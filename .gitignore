@@ -1,0 +1,69 @@
+# ======================
+# NODE / REACT
+# ======================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+
+# ======================
+# ENV FILES
+# ======================
+.env
+*.env
+backend/.env
+frontend/.env
+
+
+# ======================
+# PYTHON
+# ======================
+venv/
+backend/venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# ======================
+# AI MODELS
+# ======================
+backend/storage/models/*
+backend/storage/evidence/*
+
+# keep empty folders
+!backend/storage/models/.gitkeep
+!backend/storage/evidence/.gitkeep
+
+
+# ======================
+# VIDEOS / TEST DATA
+# ======================
+*.mp4
+*.avi
+*.mkv
+
+
+# ======================
+# INSTALLER / BUILD
+# ======================
+dist/
+build/
+*.exe
+*.spec
+Output/
+
+
+# ======================
+# IDE
+# ======================
+.vscode/
+
+
+# ======================
+# LOGS
+# ======================
+*.log
